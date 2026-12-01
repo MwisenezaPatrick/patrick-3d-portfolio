@@ -14,6 +14,15 @@ export const Projects = () => {
       githubUrl: "https://github.com/mwisenezapatrick/",
     },
     {
+      title: "BrandAssist AI",
+      description:
+        "An AI-powered customer support automation prototype built with Python, retrieval-augmented generation (RAG), evidence-grounded responses, automated evaluation, and human review.",
+      tags: ["Python", "FastAPI", "RAG", "Qwen", "LLM Evaluation", "AI Automation"],
+      gradient: "from-purple-500/20 to-blue-500/20",
+      demoUrl: "https://patrick-3d-portfolio.vercel.app/",
+      githubUrl: "https://github.com/MwisenezaPatrick/brand-aligned-support-llm",
+    },
+    {
       title: "Real Estate",
       description:
         "A responsive real estate portfolio website built with React, Vite, Tailwind CSS, Bootstrap, and Framer Motion. Features smooth animations, project showcases, testimonials, and contact form.",

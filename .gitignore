@@ -24,3 +24,6 @@ dist-ssr
 *.sw?
 .vercel
 .env*
+
+# Local source backups
+src/components/Projects.tsx.backup
